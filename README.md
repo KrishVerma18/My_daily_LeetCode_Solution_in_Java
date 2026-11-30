@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1260-shift-2d-grid](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1260-shift-2d-grid) |
 | [1352-product-of-the-last-k-numbers](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1354-construct-target-array-with-multiple-sums](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1354-construct-target-array-with-multiple-sums) |
+| [1357-apply-discount-every-n-orders](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -286,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0268-missing-number](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/0268-missing-number) |
 | [0391-perfect-rectangle](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/0391-perfect-rectangle) |
 | [1096-brace-expansion-ii](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1096-brace-expansion-ii) |
+| [1357-apply-discount-every-n-orders](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -604,6 +606,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/0232-implement-queue-using-stacks) |
 | [1352-product-of-the-last-k-numbers](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1357-apply-discount-every-n-orders) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
