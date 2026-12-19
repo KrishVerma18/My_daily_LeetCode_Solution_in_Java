@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1882-process-tasks-using-servers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/2029-stone-game-ix) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/2075-decode-the-slanted-ciphertext) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -437,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0234-palindrome-linked-list](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/0283-move-zeroes) |
 | [0647-palindromic-substrings](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/0647-palindromic-substrings) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
