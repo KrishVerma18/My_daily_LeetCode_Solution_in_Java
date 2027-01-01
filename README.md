@@ -417,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -901,4 +902,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/KrishVerma18/My-daily-LeetCode-Solution-Java-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
